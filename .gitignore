@@ -1,0 +1,51 @@
+# Python & Backend
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Databases & Uploaded / Private Data
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+backend/uploads/
+/uploads/
+*.xlsx
+*.xls
+*.csv
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Internal project / design docs & local release scripts
+design.md
+GPay_QR_Kit_Prototype_Build_Document.md
+update.md
+scripts/
+
+# Node & Next.js
+node_modules/
+frontend/.next/
+.next/
+out/
+build/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# Logs & OS / IDE
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
