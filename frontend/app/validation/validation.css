@@ -1,0 +1,46 @@
+/* Validation Lab (vl-*) — self-contained, theme-aware via globals tokens */
+.vl-hero{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-bottom:16px}
+.vl-hero .spacer{flex:1}
+.vl-pick{max-width:380px;margin-left:auto}
+.vl-health{display:flex;gap:0;margin-bottom:16px;overflow:hidden;padding:0;align-items:stretch}
+.vl-health-l{display:flex;gap:14px;align-items:center;padding:18px;min-width:0;flex:1.2;border-right:1px solid var(--border)}
+.vl-fname{font-size:15px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vl-tiles{display:grid;grid-template-columns:repeat(4,1fr);flex:2}
+.vl-tile{padding:14px 16px;border-left:1px solid var(--border)}
+.vl-tile:first-child{border-left:none}
+.vl-tile b{font-size:22px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.vl-tile span{display:block;font-size:11px;color:var(--text-muted);font-weight:700;text-transform:uppercase;letter-spacing:.06em;margin-top:2px}
+.vl-tile.good b{color:var(--success)}
+.vl-tile.warnk b{color:#b45309}
+[data-theme="dark"] .vl-tile.warnk b{color:var(--warning)}
+.vl-tile.bad b{color:var(--danger)}
+.vl-health{border-left:4px solid var(--border-strong)}
+.vl-health.ok{border-left-color:var(--success)}
+.vl-health.warn{border-left-color:var(--warning)}
+.vl-inspect{padding:0;overflow:hidden}
+.vl-bar{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:14px 16px;border-bottom:1px solid var(--border);background:var(--bg-secondary)}
+.vl-filters{display:flex;gap:6px;flex-wrap:wrap}
+.vl-f{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--border);background:var(--surface);padding:7px 13px;border-radius:8px;font-size:12.5px;font-weight:800;color:var(--text-secondary);cursor:pointer;transition:all .15s}
+.vl-f:hover{border-color:var(--primary);color:var(--primary)}
+.vl-f.on{background:var(--primary);border-color:var(--primary);color:#fff;box-shadow:var(--brand-glow)}
+.vl-tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.vl-scroll{max-height:54vh;overflow:auto;border-radius:0;border-left:none;border-right:none}
+.vl-scroll .table{font-size:13px}
+.vl-scroll thead th{position:sticky;top:0;z-index:2;box-shadow:0 1px 0 var(--border-strong)}
+.vl-scroll tbody tr{transition:background .12s}
+.vl-scroll tbody tr:hover{background:var(--primary-light)}
+[data-theme="dark"] .vl-scroll tbody tr:hover{background:rgba(59,130,246,.08)}
+.vl-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:12px 16px;font-size:13px;color:var(--text-secondary)}
+/* shared bits (mirrored from intake console so this page stays standalone) */
+.iu-logo{width:48px;height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center;color:#fff;flex-shrink:0}
+.iu-title{font-size:22px;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.iu-sub{font-size:12.5px;color:var(--text-secondary);margin-top:2px}
+.iu-ring{position:relative;flex-shrink:0}
+.iu-ring-c{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:800}
+.iu-search{display:flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:0 12px;box-shadow:var(--shadow-card)}
+.iu-search input{border:none;outline:none;background:none;flex:1;font-size:13px;color:var(--text);min-width:0}
+.iu-rownum{width:64px;color:var(--text-muted)}
+.iu-cell{max-width:280px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.iu-empty-rows{text-align:center;padding:44px 16px;color:var(--text-secondary);font-size:13.5px}
+@media(max-width:900px){.vl-health{flex-direction:column}.vl-health-l{border-right:none;border-bottom:1px solid var(--border)}.vl-tiles{grid-template-columns:repeat(2,1fr)}.vl-tile:nth-child(3){border-left:none}.vl-tile{border-top:1px solid var(--border)}.vl-tile:nth-child(-n+2){border-top:none}}
+@media(max-width:640px){.vl-pick{max-width:100%;margin-left:0;width:100%}.vl-scroll{max-height:60vh}.iu-cell{max-width:160px}.vl-foot span{width:100%;text-align:center}.vl-foot div:last-child{margin:0 auto}}
